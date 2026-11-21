@@ -17,7 +17,7 @@ General data analysis outline
 Additional analyses
 1) Cell subtype composition and variability
 2) Cell-cell communication
-3) Differential gene and isoform expression (global + cell subtype specific)
+3) Differential gene and isoform expression (cell subtype specific)
 4) Isoform classification
 5) Differential transcript isoform usage
 6) Transcription factor assessment
